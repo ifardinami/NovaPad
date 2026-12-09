@@ -1,0 +1,13 @@
+# Machine-local development-tool state
+/annotations/
+/bin/
+/cache/
+/conversations/
+/daemon/
+/lib/
+/persistent_terminals/
+/plugin_data/
+/agyhub_summaries_proto.pb
+/antigravity_state.pbtxt
+/conversation_summaries.db*
+/installation_id
